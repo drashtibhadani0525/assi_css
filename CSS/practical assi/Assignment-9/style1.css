@@ -1,0 +1,76 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color:rgba(229, 185, 185, 0.813);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.form-container {
+  background: rgb(247, 245, 245);
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 10px 10px 10px gray;
+  width: 100%;
+  max-width: 400px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+textarea{
+  border-radius: 5px;
+  height: 100px;
+  border-width: 2px;
+}
+
+
+button {
+  background-color: #23ae34;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 19px;
+  transition: background-color 0.3s;
+ margin: 23px;
+ margin-left: 3px;
+
+  
+}
+
+button:hover {
+  background-color:rgb(77, 15, 15);
+}
+form{
+  display: block;
+  padding: 10px;
+  margin: 10px;
+}
+label{
+  margin: 5px;
+  font-size: 20px;
+  display: block;
+  margin: 12px;
+  
+
+}
+#name,#email,#message{
+  height: 30px;
+  width: 300px;
+  font-size: 15px;
+  border-radius: 5px;
+  border-width: 3px;
+}
+input:hover{
+  border-color: blue;
+}
+textarea:hover{
+  border-color: blue;
+}
+

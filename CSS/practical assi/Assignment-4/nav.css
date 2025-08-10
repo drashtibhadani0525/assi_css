@@ -1,0 +1,27 @@
+.nav{
+    height: 100px;
+    width: 550;
+    background-color:burlywood;
+    text-align: center;
+   
+     
+}
+.menu{
+    display: inline-block;
+    margin: 40px;
+    /* row-gap: 20px; */
+    font-size: 40px;  
+    
+    
+}
+a:link{
+    color:black;
+}
+a:hover{
+    color:red;
+}
+
+a{
+    text-decoration: none;
+     justify-content: space-between;
+}
